@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        h1{
+            color:darkblue;
+          
+        }
+        .Nav-bar{
+            background-color: #D3D3D3;
+            padding: 16px;
+            color: #551A8B;
+            font-weight: bold;
+           display: flex;
+           justify-content: space-evenly;
+          padding: 18px;
+           margin: 5px;
+        }
+       a{
+           text-decoration: none;
+          
+        }
+
+        .outer-box{
+            border:5px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height:  200px;
+            margin: 10px 0px 0px;
+        }
+        
+        .inner-box{
+            background-color: lightblue;
+        }
+     table,tr{
+       display: flex;
+    flex-direction: row;
+      
+     }
+    th{
+        flex: 1;
+        border: 1px solid gray;
+        text-align: center;
+        padding: 20px;
+    }
+    .outer-bo{
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+
+    }
+    .card{
+        background-color: #f08080;
+        color: white;
+        margin:10px;
+       padding: 20px;
+      width: 300px;
+      text-align: center;
+    }
+ .divlayout{
+    margin: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+ .sidebar{
+    flex: 1;
+    background-color: #D3D3D3;
+    padding: 20px;
+    color: #000000;
+    margin: 16px;
+
+ }.Maincontent {
+   flex: 3;
+    align-items: center;
+    background-color: #ADD8E6;
+    color: #000000;
+    padding: 20px;
+    margin: 16px;
+ }
+
+ .outer-column{
+    display: block;
+    border: 5px solid black;
+   text-align: center;
+ }
+ .inner-column{
+
+  
+    background-color: #FFB6C1;
+    margin: 10px;
+    padding: 10px;
+
+ }
+
+
+
+    </style>
+</head>
+<body>
+   <div><h1>1.Navigation Bar</h1></div>
+    <nav>
+        <div class="Nav-bar">
+          <div class="home">
+            <a href="#">Home</a>
+          </div>
+          <div class="Project">
+            <a href="#">Project</a>
+          </div>
+          <div class="about"><a href="#">About</a></div>
+         <div class="Contact">
+           <a href="#">Contact</a>
+         </div>
+
+        </div>
+
+    </nav>
+
+    <div>
+        <h1>2.Centering Content</h1>
+    </div>
+    <div class="outer-box">
+        <div class="inner-box">
+            <p>I'm perfectly  Centering</p>
+        </div>
+    </div>
+
+
+    <div>
+        <h1>3.Equal-width Columns</h1>
+       <table>
+        <tr>
+            <th>Column1</th>
+            <th>Column2</th>
+            <th>Column3</th>
+        </tr>
+       </table>
+      </div>
+      <div>
+        <h1>4.Card Layout with wrapping
+        </h1>
+        <div class="outer-bo">
+          <div class="card">Card 1</div>
+          <div class="card">Card 2</div>
+          <div class="card">Card 3</div>
+          <div class="card">Card 4</div>
+          <div class="card">Card 5</div>
+        </div>
+    </div>
+  <h1>5.Sidebar+ Content Layout</h1>
+   <div class="divlayout">
+ <div class="sidebar">Sidebar</div>
+ <div class="Maincontent">Main Content Area</div>
+
+   </div>
+   <h1>7.Column direction</h1>
+   <div class="outer-column">
+   <div class="inner-column">Top</div>
+      <div class="inner-column">Middle</div>
+     <div class="inner-column">Bottom</div>
+
+   </div>
+
+</body>
+</html>
